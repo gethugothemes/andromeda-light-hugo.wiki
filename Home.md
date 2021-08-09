@@ -7,10 +7,3 @@ The [demo site](https://demo.gethugothemes.com/andromeda-light/) here. Make sure
 ExampleSite can be found here: [exampleSite](https://github.com/gethugothemes/andromeda-light/tree/master/exampleSite). The demo is built up with exampleSite as the source.
 
 ---
-
-### Quick Links
--   **[Installation](./installation)**
--   **[Configuration](./configuration)**
--   **[Parameters](./parameters)**
--   **[Navigation/Menus](./menus)**
--   **[Maintain Pages](./maintain-pages)**

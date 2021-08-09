@@ -2,5 +2,5 @@
 -   **[Installation](./installation)**
 -   **[Configuration](./configuration)**
 -   **[Parameters](./parameters)**
--   **[Main Menu](./main-menu)**
+-   **[Navigation/Menus](./Navigation-or-Menus)**
 -   **[Maintain Pages](./maintain-pages)**

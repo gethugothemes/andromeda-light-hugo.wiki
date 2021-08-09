@@ -29,11 +29,6 @@ contact_form_action = "https://formspree.io/f/xgernlzd" # contact form works wit
 ```
 
 ```toml
-# copyright
-copyright = "Designed By [Themefisher](https://themefisher.com/) & Developed By [Gethugothemes](https://gethugothemes.com/)"
-```
-
-```toml
 # custom script on header, example: custom_script= "<script>console.log(\"Hello World\")</script>" 
 custom_script= "" 
 ```
@@ -87,7 +82,7 @@ button = "I Accept"
 [cta]
 enable = true
 title = "Get Andromeda-Premium Now"
-content = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi egestas <br> Werat viverra id et aliquet. vulputate egestas sollicitudin."
+content = "Lorem ipsum dolor sit amet, consectetur adipiscing elit egestas Werat viverra id et aliquet."
 button = "Download The Theme"
 button_link = "https://gethugothemes.com/products/andromeda/"
 

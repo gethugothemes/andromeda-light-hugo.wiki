@@ -2,7 +2,7 @@
 -   **[Installation](./installation)**
 -   **[Configuration](./configuration)**
 -   **[Parameters](./parameters)**
--   **[Navigation/Menus](./menus)**
+-   **[Navigation/Menus](./Navigation-or-Menus)**
 -   **[Maintain Pages](./maintain-pages)**
 
 **[Go-To-Top 🔼](#toc)**

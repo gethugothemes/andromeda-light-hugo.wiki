@@ -4,5 +4,3 @@
 -   **[Parameters](./parameters)**
 -   **[Navigation/Menus](./Navigation-or-Menus)**
 -   **[Maintain Pages](./maintain-pages)**
-
-**[Go-To-Top 🔼](#toc)**
